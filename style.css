@@ -1,0 +1,18 @@
+#adatbevitel{
+    width: 300px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+#tev_label{
+    padding: 10px;
+}
+
+#tevekenyseg{
+    padding: 5px 10px;
+}
+
+#gomb{
+    padding: 5px 10px;
+}
